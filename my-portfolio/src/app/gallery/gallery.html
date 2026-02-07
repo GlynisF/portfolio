@@ -1,0 +1,15 @@
+<p>Gallery works!</p>
+<div class="gallery" #gallery>
+  <ul class="cards" #cards>
+    <li *ngFor="let img of prototypes; let i = index; trackBy: trackByIndex">
+      <mat-icon [svgIcon]="img.name" class="proto-frame"></mat-icon>
+      <!-- OR, if using mat-icon as SVG icon -->
+      <!-- <mat-icon [svgIcon]="img.name"></mat-icon> -->
+    </li>
+  </ul>
+
+  <div class="actions">
+    <button class="prev" #prevBtn>Prev</button>
+    <button class="next" #nextBtn>Next</button>
+  </div>
+</div>

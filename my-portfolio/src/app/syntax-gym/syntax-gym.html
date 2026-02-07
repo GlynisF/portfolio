@@ -1,0 +1,132 @@
+<div class="container">
+  <section class="panel panel1">
+    <div class="header-container">
+      <h1 class="lexend-display-3">Syntax Gym</h1>
+      <div class="description-container">
+        <span class="year">UI<span class="seperator">◈</span>UX 2022</span>
+        <span class="description"
+          >Syntax Gym is a conceptual <i class="caps">ui/ux</i> design project created with a
+          specific user demographic in mind. The primary objective was to design a seamless user
+          experience that guides individuals through the process of signing up for fitness classes
+          offered by Syntax Gym. The project followed a user-centered design process to ensure the
+          interface is intuitive, accessible (<i class="caps">wcag</i>-compliant), and visually
+          clear. Each screen emphasizes a straightforward user flow and includes a prominent call to
+          action to motivate engagement and minimize friction.</span
+        >
+      </div>
+    </div>
+  </section>
+
+  <section class="panel panel2">
+    <div class="project-details">
+      <div class="left-col">
+        <div class="scope">
+          <div class="header-lg">Scope</div>
+          <p class="text">
+            The concept for this project was developed using a structured UI/UX design process and
+            divided into two phases. In the first phase, our team conducted contextual inquiries,
+            developed personas, and created a user flow chart to define key user interactions. In
+            the second phase, I individually handled the wireframing, design system, and prototype
+            design, ensuring the final product aligned with user needs and accessibility standards.
+          </p>
+        </div>
+        <div class="tech-container">
+          <div class="tech header-lg">Technology, Tools & Methods</div>
+          <mat-chip-listbox class="chip-box" aria-label="Technologies used">
+            <mat-chip>Figma</mat-chip>
+            <mat-chip>Prototyping</mat-chip>
+            <mat-chip>Components</mat-chip>
+            <mat-chip>Product Design</mat-chip>
+            <mat-chip>Branding</mat-chip>
+            <mat-chip>Wireframes</mat-chip>
+            <mat-chip>Moodboarding</mat-chip>
+            <mat-chip>Screen Design</mat-chip>
+            <mat-chip>Device Testing</mat-chip>
+            <mat-chip>Information Architechture</mat-chip>
+            <mat-chip>Design Systems</mat-chip>
+            <mat-chip>Progressive Disclosure</mat-chip>
+            <mat-chip>Accessibility</mat-chip>
+            <mat-chip>UI Design</mat-chip>
+            <mat-chip>A11y</mat-chip>
+            <mat-chip>Heuristic Evaluation</mat-chip>
+            <mat-chip>User Research</mat-chip>
+            <mat-chip>Responsive Design</mat-chip>
+          </mat-chip-listbox>
+        </div>
+      </div>
+
+      <div class="overview">
+        <div class="header-lg">Overview</div>
+        <div class="desc-container">
+          <span class="title text"><strong>Role</strong></span>
+          <p class="text">Team Leader</p>
+        </div>
+        <div class="desc-container">
+          <span class="title text"> <strong>Responsibilities</strong></span>
+          <p class="text">
+            Coordinate group activities, delegate tasks, oversee completion, ensure deadlines are
+            met, and submit assignments on behalf of the group.
+          </p>
+        </div>
+        <div class="desc-container">
+          <span class="title text"> <strong>Goal</strong></span>
+          <p class="text">
+            Design an accessible, user-friendly, and intuitive website that streamlines the group
+            class sign-up process by minimizing friction and frustration—enabling gym members to
+            easily register for classes, guiding them towards a smooth & positive experience.
+          </p>
+        </div>
+
+        <div class="execution">
+          <div class="header-lg">Execution</div>
+
+          <p class="text">
+            Each page was designed with clear, consistent calls to action that guided users toward
+            class sign-up. Strategic imagery and progressive disclosure were used to highlight key
+            features and present information in digestible steps. The design adhered to WCAG and
+            A11y accessibility standards, ensuring usability for individuals of all experience
+            levels. The sign-up form included options for accessibility needs and user comments to
+            support inclusivity. Interactive elements were developed to encourage engagement and
+            retention, while a unified design system maintained visual consistency and strengthened
+            the Syntax Gym brand identity across all screens.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="panel panel3">
+    <div class="wf-grid">
+      <div class="header-lg">Wireframes</div>
+      <div class="wf-details">
+        <span class="title text wf-title"><strong>Thought Process</strong></span>
+        <ul class="wf-list">
+          <li class="wf-li">
+            Placement of items within the nav + layout is dependent on level of heirechy
+          </li>
+          <li class="wf-li">Each process/step required for signing up gets a designated page</li>
+          <li class="wf-li indent">Each page clearly states it's purpose</li>
+          <li class="wf-li">Apply a simple single column layout centered to page</li>
+          <li class="wf-li">Clear CTA on each page</li>
+          <li class="wf-li"></li>
+        </ul>
+      </div>
+
+      <div class="wf-images">
+        <button matIconButton type="button" (click)="prevFrame()">
+          <mat-icon class="wf-button">arrow_left</mat-icon>
+        </button>
+        @for (frame of wireframes; let i = $index; track i) {
+          <figure [class.active]="i === currentIndex">
+            <div class="wf-container">
+              <mat-icon [svgIcon]="frame.name" class="frame-svg"></mat-icon>
+              <figcaption class="caption">{{ frame.label }}</figcaption>
+            </div>
+          </figure>
+        }
+        <button matIconButton type="button" (click)="nextFrame()">
+          <mat-icon class="wf-buton">arrow_right</mat-icon>
+        </button>
+      </div>
+    </div>
+  </section>
+</div>
